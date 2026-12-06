@@ -3,6 +3,7 @@ A new programming language, with no purpose at all. (a bit experimental)
 
 # IMPORTANT
 Only available in Portuguese!!
+soll.py is DEPRECATED AND WILL NO LONGER RECEIVE BUG FIXES AND NEW FUNCIONALITIES!!
 
 # Installation
 
